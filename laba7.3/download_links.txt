@@ -1,0 +1,8 @@
+# Файл с ссылками для скачивания
+# Формат: <URL> <путь_сохранения>
+# Первая строка - изображение, вторая - mp3 файл
+
+# Пример для изображения (замените на реальную ссылку):
+https://images.unsplash.com/photo-1506905925346-21bda4d32df4 ./downloads/image.jpg
+# Пример для mp3 (замените на реальную ссылку):
+https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3 ./downloads/song.mp3
